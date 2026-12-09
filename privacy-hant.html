@@ -182,6 +182,15 @@
             outline-offset: 3px;
         }
 
+        code {
+            padding: 0 0.2em;
+            border-radius: 4px;
+            background: rgba(74, 93, 58, 0.06);
+            font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+            font-size: 0.85em;
+            overflow-wrap: anywhere;
+        }
+
         @media (max-width: 600px) {
             .back-nav {
                 position: static;
@@ -261,13 +270,20 @@
 
     <main>
         <article class="card">
-            <p class="updated">更新日期：2026 年 11 月 7 日</p>
+            <p class="updated">更新日期：2026 年 12 月 9 日</p>
+
+            <p>本政策適用於《楞嚴經》iOS、Android App 及支援網站。</p>
 
             <h2>本機資料</h2>
-            <p>閱讀記錄、收藏和設定僅儲存在裝置上，開發者不會蒐集。App 無帳戶、廣告、第三方分析或追蹤。</p>
+            <p>閱讀與聽經進度、搜尋記錄、收藏、提醒和顯示設定儲存在裝置上，不會傳送給開發者。App 不需要帳戶，不含廣告、第三方分析或跨 App 追蹤。Android 版不啟用雲端備份；iOS 系統備份由使用者的裝置設定控制。</p>
 
-            <h2>刪除與支援</h2>
-            <p>刪除 App 可移除本機資料；系統備份由 iOS 控制。透過 App 或支援網站提交的回饋用於處理問題，30 天內刪除；需提前刪除請透過<a href="https://xuan9.github.io/lengyan/">支援頁面</a>聯絡。</p>
+            <h2>音訊與網路</h2>
+            <p>聽經時，iOS 版會從 Apple 託管資源下載音訊，並只在受控故障回退時存取 Cloudflare；Android 版從 Cloudflare 隨選下載音訊。服務商會處理完成 HTTPS 請求所必需的一般連線資訊，例如 IP 位址、請求時間和所請求的音訊檔案。App 和開發者不將這些資訊用於廣告、分析、使用者畫像或跨 App 追蹤。</p>
+            <p>音訊只有在完整檔案的長度和 SHA-256 校驗值通過驗證後才會用於播放，並儲存在 App 本機快取中。非活動快取可依空間和閒置期限清理；刪除 App 會刪除其本機資料和快取。</p>
+
+            <h2>分享、外部連結與支援</h2>
+            <p>只有在您主動選擇分享、儲存或開啟外部連結時，相應內容或網址才會交給您選擇的系統 App、檔案提供者或瀏覽器；其處理受對應服務的政策約束。</p>
+            <p>當您主動透過 iOS 版 App 內「問題回饋」（傳送至開發者託管的回饋服務 <code>https://lengyan-feedback.dhyana9.workers.dev/</code>，僅包含應用識別碼 <code>productID</code> 與您輸入的文字內容）或<a href="https://xuan9.github.io/lengyan/">支援網站</a>提交回饋時，服務只保存您主動提交的內容和提交時間，用於處理問題，並在 30 天內刪除；為防止濫用，服務會以 IP 位址的加密摘要進行短時頻率限制，不保存 IP 位址；需要提前刪除可透過上述回饋管道或支援網站聯絡。App 不會自動附帶閱讀記錄、收藏、裝置識別碼或精確硬體型號；若您在回饋正文中主動填寫電子郵件、電話等聯絡方式，該等資訊亦會隨內容一併送出。Android 版暫不提供 App 內回饋提交。</p>
         </article>
     </main>
 </body>
